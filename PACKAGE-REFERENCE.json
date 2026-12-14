@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-subscriptions",
-  "version": "0.9.16",
-  "registry": "https://registry.npmjs.org/dsh-plugin-subscriptions/0.9.16",
-  "archive": "https://registry.npmjs.org/dsh-plugin-subscriptions/-/dsh-plugin-subscriptions-0.9.16.tgz",
-  "integrity": "sha512-f97YjPvnUJowOZpOpkZZP1GaB4HA3XY/tZNhtULUlalPnZH54IlH0X42YaifE7cu89ruVNDkZGEwpeSSts3EpQ=="
+  "version": "0.11.1",
+  "registry": "https://registry.npmjs.org/dsh-plugin-subscriptions/0.11.1",
+  "archive": "https://registry.npmjs.org/dsh-plugin-subscriptions/-/dsh-plugin-subscriptions-0.11.1.tgz",
+  "integrity": "sha512-K1q08K5F+S58WmmAW3VZHBA09he/BTz48pBcSip6efA/bGmURxA5OU8awLw8XH4vjoXJ5PZvE4YwFpHFRM53Ww=="
 }
